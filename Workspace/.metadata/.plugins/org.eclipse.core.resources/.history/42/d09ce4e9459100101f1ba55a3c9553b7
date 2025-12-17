@@ -1,0 +1,18 @@
+//Question 1: Write a Java program to reverse a string with and without reverse() function.
+
+package Assignment;
+
+public class ReverseAString {
+
+	public static void main(String[] args) {
+		
+		String str = "eclipse";
+		
+		StringBuilder s = new StringBuilder(str);
+		
+		System.out.println("Actual string: "+ s);
+		System.out.println("Reversed string: "+ s.reverse());
+
+	}
+
+}

@@ -1,0 +1,31 @@
+package Assignment;
+
+//Java Doesn't support Multiple Inheritance
+import java.io.*;
+
+//First Parent Class 
+class Parent1 {
+	void fun() {
+		System.out.println("Parent1");
+	}
+}
+
+//Second Parent Class
+class Parent2 {
+	void fun() {
+		System.out.println("Parent2");
+	}
+}
+
+//Inheriting Properties of
+//Parent1 and Parent2
+class Test extends Parent1,Parent2
+{
+	// main method
+	public static void main(String args[]) {
+		// Creating instance of Test
+		Test t = new Test();
+
+		t.fun();
+	}
+}

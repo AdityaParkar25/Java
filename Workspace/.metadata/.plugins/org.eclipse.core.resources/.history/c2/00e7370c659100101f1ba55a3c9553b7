@@ -1,0 +1,28 @@
+// Question 5: Write a Java Program to implement multiple inheritance
+
+// Java DOES NOT support Multiple Inheritance using classes.
+
+package Assignment;
+
+import java.io.*;
+
+class Parent1 {
+	void fun() {
+		System.out.println("Parent1");
+	}
+}
+
+class Parent2 {
+	void fun() {
+		System.out.println("Parent2");
+	}
+}
+
+public class test {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,43 @@
+4:40:14 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+4:40:14 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+4:40:14 Microsoft.Shutdown.TabStripModel.CloseTabs
+4:40:14 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+4:40:14 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+4:40:14 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+4:40:14 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+4:40:14 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+4:40:14 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+4:40:14 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+4:40:14 Tab22 RenderProcessGone
+4:40:14 Microsoft.UnloadController.ClearUnloadState
+4:40:14 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+4:40:14 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+4:40:14 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+4:40:14 Microsoft.UnloadController.ClearUnloadState
+4:40:14 Browser22 Close Tab22 at 0
+4:40:14 Tab22 WebContentsDestroyed
+4:40:14 Microsoft.UnloadController.TabStripEmpty
+4:40:14 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+4:40:14 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+4:40:14 Microsoft.Shutdown.OnWindowClosing
+4:40:14 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+4:40:14 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+4:40:14 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+4:40:14 Widget Closed: BrowserFrame
+4:40:14 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+4:40:14 Microsoft.Shutdown.OnWindowClosing
+4:40:14 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+4:40:14 Microsoft.Last_Browser_Removed
+0:00:00 Startup
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
+0:00:00 Microsoft.NewBrowser_Popup
+0:00:00 Microsoft.BrowserList.AddBrowser
+0:00:00 Browser1 Insert active Tab1 at 0
+0:00:00 Tab1 StartNav1 #auto_toplevel
+0:00:00 Tab1 StartNav2 #typed
+0:00:00 Tab1 FinishNav1
+0:00:00 Tab1 PageLoad
+0:00:02 Tab1 FinishNav2
+0:00:11 Tab1 PageLoad
+0:00:25 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
